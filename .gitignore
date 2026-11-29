@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Editors
+.vscode/
+.idea/
+
+# Things the program creates while you try it
+txt_recovery_demo/
+recovered_*/
+*.img
+
+# Operating system
+.DS_Store
+Thumbs.db

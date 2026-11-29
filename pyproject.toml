@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "txt-file-recovery"
+version = "1.0.0"
+description = "A small, beginner-friendly tool to safely delete, restore and deep-scan .txt files."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "TXT File Recovery team" }]
+keywords = ["data recovery", "txt", "education", "undelete"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: System :: Recovery Tools",
+    "Intended Audience :: Education",
+]
+
+[project.scripts]
+txt-recovery = "txt_recovery.main:main"
+
+[tool.setuptools]
+packages = ["txt_recovery"]
